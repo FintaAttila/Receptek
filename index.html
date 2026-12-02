@@ -1,29 +1,38 @@
 <!DOCTYPE html>
-<html>
+<html lang="hu">
 <head>
 <meta charset="UTF-8">
-<title>Attila weboldala</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Attila receptgyűjteménye</title>
 
 <style>
 
 body{
-   margin:0;
-    font-family:Arial, sans-serif;
-
     margin:0;
     font-family:Arial, sans-serif;
     background:#f5f5f5;
 }
 
-.header{
-    background-image:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1600');
-    background-size:cover;
-    background-position:center;
+/* Fejléc */
 
+.header{
+    background:#1f2937;
     color:white;
     text-align:center;
-    padding:120px 20px;
+    padding:60px 20px;
 }
+
+.header h1{
+    margin:0;
+    font-size:48px;
+}
+
+.header p{
+    font-size:20px;
+}
+
+/* Menü */
 
 .menu{
     background:#374151;
@@ -43,97 +52,153 @@ body{
     color:#fbbf24;
 }
 
+/* Tartalom */
+
 .tartalom{
-    max-width:1000px;
+    max-width:1200px;
     margin:auto;
     padding:30px;
 }
 
-.szakasz{
+/* Kártyák */
+
+.recept-grid{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.recept-kartya{
+    width:250px;
     background:white;
-    margin-bottom:20px;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+
+    transition:0.3s;
+}
+
+.recept-kartya:hover{
+    transform:translateY(-5px);
+}
+
+.recept-kartya a{
+    text-decoration:none;
+    color:#1f2937;
+}
+
+.recept-kartya h2{
+    margin-top:0;
+}
+
+.lablec{
+    text-align:center;
+    margin-top:50px;
     padding:20px;
-    border-radius:10px;
-    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    color:#666;
 }
 
 </style>
+
 </head>
 
 <body>
 
 <div class="header">
-    <h1>Attila weboldala</h1>
-    <p>Receptek • Utazás • Cipőjavítás</p>
+
+    <h1>🍽️ Attila receptgyűjteménye</h1>
+
+    <p>
+        Receptek • Utazás • Saját kedvencek
+    </p>
+
 </div>
 
 <div class="menu">
-    <a href="#fooldal">Főoldal</a>
-    <a href="#receptek">Receptek</a>
-    <a href="#utazas">Utazás</a>
-    <a href="#cipo">Cipőjavítás</a>
-    <a href="#kapcsolat">Kapcsolat</a>
+
+    <a href="index.html">Főoldal</a>
+
 </div>
 
 <div class="tartalom">
 
-    <div class="szakasz" id="fooldal">
-        <h2>Főoldal</h2>
-        <p>Üdvözöllek a személyes weboldalamon!</p>
-    </div>
-
-    <div class="szakasz" id="receptek">
-
-    <h2>Receptek</h2>
+    <h2 style="text-align:center;">
+        Válassz kategóriát
+    </h2>
 
     <div class="recept-grid">
 
         <div class="recept-kartya">
-           <h3><a href="#levesek">🍲 Levesek</a></h3>
 
-            <ul>
-                <li>Gulyásleves</li>
-                <li>Húsleves</li>
-                <li>Babgulyás</li>
-                <li>Jókai bableves</li>
-            </ul>
+            <a href="levesek.html">
+
+                <h2>🍲 Levesek</h2>
+
+                <p>
+                    Gulyásleves, húsleves,
+                    bableves és egyéb levesek.
+                </p>
+
+            </a>
+
         </div>
 
         <div class="recept-kartya">
-           <h3><a href="#tesztak">🍝 Tészták</a></h3>
 
-            <ul>
-                <li>Palacsinta</li>
-                <li>Túrós csusza</li>
-                <li>Lasagne</li>
-                <li>Milánói makaróni</li>
-            </ul>
+            <a href="tesztak.html">
+
+                <h2>🍝 Tészták</h2>
+
+                <p>
+                    Palacsinta, csusza,
+                    lasagne és tésztaételek.
+                </p>
+
+            </a>
+
         </div>
 
         <div class="recept-kartya">
-            <h3><a href="#sulthusok">🍖 Sülthúsok</a></h3>
 
-            <ul>
-                <li>Sertéssült</li>
-                <li>Rántott hús</li>
-                <li>Csülök pékné módra</li>
-                <li>Tarja sütőben</li>
-            </ul>
+            <a href="sulthusok.html">
+
+                <h2>🍖 Sülthúsok</h2>
+
+                <p>
+                    Rántott hús, sültek,
+                    grillételek.
+                </p>
+
+            </a>
+
         </div>
 
         <div class="recept-kartya">
-            <h3><a href="#apakajai">👨‍🍳 Apa kajái</a></h3>
 
-            <ul>
-                <li>Apa gulyása</li>
-                <li>Apa kedvenc pörköltje</li>
-                <li>Kemencés krumpli</li>
-                <li>Titkos bográcsos recept</li>
-            </ul>
+            <a href="apakajai.html">
+
+                <h2>👨‍🍳 Apa kajái</h2>
+
+                <p>
+                    Saját receptek,
+                    családi kedvencek.
+                </p>
+
+            </a>
+
         </div>
 
     </div>
 
 </div>
+
+<div class="lablec">
+
+    © 2026 Attila receptgyűjteménye
+
+</div>
+
 </body>
 </html>
